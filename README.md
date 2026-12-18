@@ -1,5 +1,10 @@
 # ragtorch
 
+<p align="center">
+  <img src="https://payamfirouzfar.github.io/assets/ragtorch-architecture.svg" alt="RAG-MODULE custom 3D project illustration" width="100%" />
+</p>
+
+
 A provider-independent Python framework for building RAG systems from composable, inspectable, and testable pieces.
 
 **Actively developed · pre-1.0**
